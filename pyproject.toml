@@ -1,0 +1,19 @@
+[project]
+name = "nt-web-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alpaca-py>=0.43.2",
+    "altair>=6.0.0",
+    "bear-lake>=0.1.5",
+    "polars>=1.36.1",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.52.2",
+]
+
+[dependency-groups]
+dev = [
+    "watchdog>=6.0.0",
+]

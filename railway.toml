@@ -3,4 +3,4 @@ builder = "RAILPACK"
 buildCommand = "uv sync"
 
 [deploy]
-startCommand = "uv run streamlit run app.py --server.port $PORT --server.address 0.0.0.0"
+startCommand = "uv run streamlit run src/app.py --server.port $PORT --server.address 0.0.0.0"
